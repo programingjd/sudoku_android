@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              android:id="@+id/rootView"
+              android:orientation="vertical"
+              android:layout_width="fill_parent"
+              android:layout_height="fill_parent"
+              android:gravity="center_horizontal">
+  <LinearLayout android:id="@+id/gridViewContainer"
+                android:orientation="vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal">
+    <info.jdavid.games.android.sudoku.views.GridOverlayView android:id="@+id/gridOverlay"
+                                                            android:layout_width="wrap_content"
+                                                            android:layout_height="wrap_content">
+      <TextView android:id="@+id/infoHeader"
+                android:text="@string/info"
+                android:textSize="14dip"
+                android:textStyle="bold"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/header_height"
+                android:paddingLeft="10dip"
+                android:paddingRight="5dip"
+                android:drawableLeft="@drawable/empty"
+                android:drawableRight="@drawable/arrow_right_black"
+                android:textColor="@color/grid_foreground_bright"
+                android:background="@color/grid_background_bright"
+                android:gravity="right"/>
+      <info.jdavid.games.android.sudoku.views.GridView android:id="@+id/gridView"
+                                                       android:layout_width="wrap_content"
+                                                       android:layout_height="wrap_content"/>
+    </info.jdavid.games.android.sudoku.views.GridOverlayView>
+  </LinearLayout>
+  <LinearLayout android:id="@+id/cellViewContainer"
+                android:orientation="vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal">
+    <info.jdavid.games.android.sudoku.views.CellOverlayView android:id="@+id/cellOverlay"
+                                                            android:layout_width="wrap_content"
+                                                            android:layout_height="wrap_content">
+      <info.jdavid.games.android.sudoku.views.CellView android:id="@+id/cellView"
+                                                       android:layout_width="wrap_content"
+                                                       android:layout_height="wrap_content"/>
+    </info.jdavid.games.android.sudoku.views.CellOverlayView>
+  </LinearLayout>
+  <LinearLayout android:orientation="vertical"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                android:gravity="bottom"
+                android:layout_gravity="bottom">
+    <ViewAnimator android:id="@+id/switcher"
+                  android:layout_width="fill_parent"
+                  android:layout_height="50dip"
+                  android:gravity="bottom">
+      <TextView android:id="@+id/rate"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                android:paddingLeft="5dip"
+                android:paddingRight="5dip"
+                android:gravity="top"
+                android:typeface="normal"
+                android:drawableRight="@drawable/market"/>
+<!--      <LinearLayout android:id="@+id/donate"
+                        android:orientation="horizontal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"/> -->
+    </ViewAnimator>
+  </LinearLayout>
+</LinearLayout>
+

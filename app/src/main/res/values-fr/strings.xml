@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="sudoku_for_android">Sudoku pour Android</string>
+  <string name="changelog_title">Changements</string>
+  <string name="changelog"><b>Version 3.2:</b>\nMise a jour du SDK pour la pub.\n\n<b>Version 3.3</b>\nSupport de r&#xe9;solutions quelconques.\n\n<b>Version 3.5:</b>\nOption d\'installation sur carte SD.\n\n<b>Version 4.0</b>\nSuppression de la publicit&#xe9;.</string>
+  <string name="author"><b>Auteur:</b>&#xa0; David, J&#xe9;r&#xf4;me</string>
+  <string name="version"><b>Version:</b> </string>
+  <string name="contact">Bugs et suggestions: </string>
+  <string name="sudoku">Sudoku</string>
+  <string name="color_scheme">Couleurs:</string>
+  <string name="bright">Clair</string>
+  <string name="dark">Fonc&#xe9;</string>
+  <string name="fancy">Fantaisie</string>
+  <string name="ok">OK</string>
+  <string name="cancel">Annuler</string>
+  <string name="close">Fermer</string>
+  <string name="prev">Pr&#xe9;c&#xe9;dent</string>
+  <string name="next">Suivant</string>
+  <string name="undo">Annuler</string>
+  <string name="redo">Refaire</string>
+  <string name="generate">Nouvelle\ngrille</string>
+  <string name="solution">Solution</string>
+  <string name="solve">R&#xe9;soudre</string>
+  <string name="suggest">Sugg&#xe9;rer</string>
+  <string name="reset">R&#xe9;initialiser</string>
+  <string name="help">Aide</string>
+  <string name="help_about">A propos de Sudoku pour Android</string>
+  <string name="help_doc">Documentation</string>
+  <string name="help_status">Information sur le sudoku courrant</string>  
+  <string name="status">Status</string>
+  <string name="difficulty_index">Index Difficult&#xe9;:</string>
+  <string name="difficulty">Difficult&#xe9;:</string>
+  <string name="errors">Erreurs:</string>
+  <string name="quit">Quitter</string>
+  <string name="progress">G&#xe9;n&#xe9;ration d\'une nouvelle grille en cours.</string>
+  <string name="progress2">Restauration de la grille.</string>
+  <string name="no_easy_next">Auncune case ne peut &#xea;tre remplie en utilisant les m&#xe9;thodes de base.</string>
+  <string name="no_mistake">Il n\'y a pas d\'erreur.</string>
+  <string name="reset_selected">La case s&#xe9;lection&#xe9;e</string>
+  <string name="reset_all">Tout</string>
+  <string name="reset_to_highlight">Les cases remplies apr&#xe8;s la derni&#xe8;re case surlign&#xe9;e</string>
+  <string name="reset_to_error">Les cases remplies apr&#xe8;s la premi&#xe8;re erreur</string>
+  <string name="solve_next">La case suivante\n(en utilisant seulement les techniques de base)</string>
+  <string name="solve_selected">La case s&#xe9;lection&#xe9;e</string>
+  <string name="solve_all">La grille compl&#xe8;te</string>
+  <string name="error">Erreur</string>
+  <string name="error2">Le programme a re&#xe7;u une erreur.\nVeuillez envoyer les informations sur l\'erreur par email.</string>
+  <string name="report">Envoi d\'information</string>
+  <string name="send"><a href=".">Envoyer &#xe0; l\'auteur</a></string>
+  <string name="difficulty1">Relaxe</string>
+  <string name="difficulty1_description">La grille peut &#xea;tre r&#xe9;solue en entier avec les techniques de base.</string>
+  <string name="difficulty2">Normale</string>
+  <string name="difficulty2_description">Comme &#xab;Relaxe&#xbb;, mais avec moins de chiffres d&#xe9;finis au d&#xe9;part.</string>
+  <string name="difficulty3">Avanc&#xe9;e</string>
+  <string name="difficulty3_description">Les techniques de bases pourront s\'av&#xe9;rer insuffisante pour quelques cases.</string>
+  <string name="difficulty4">Difficile</string>
+  <string name="difficulty4_description">Les techniques de bases ne sont pas suffisantes pour r&#xe9;soudre la grille.</string>
+  <string name="difficulty5">Tr&#xe8;s difficile</string>
+  <string name="difficulty5_description">Comme &#xab;Difficile&#xbb;, mais avec moins de chiffres d&#xe9;finis au d&#xe9;part.</string>
+  <string name="difficulty6">Challenge</string>
+  <string name="difficulty6_description">Seulement pour les experts.</string>
+  <string name="menu_long_press">Presser longtemps sur les menus en gras pour plus d\'options</string>
+  <string name="rate_app_label">Vous aimez cette application?</string>
+  <string name="rate_app_link">Donnez lui une note sur le marchet.</string>
+  <string name="info">Info</string>
+  <string name="grid">Grille</string>
+  <string name="show"><a href=".">Montrer</a></string>
+  <string name="hide">Cacher</string>
+  <string name="yes">Oui</string>
+  <string name="no">Non</string>
+  <string name="number_of_predefined">Cases pr&#xe9;d&#xe9;finies:</string>
+  <string name="number_of_errors">Erreurs:</string>
+  <string name="before_highlight">(avant le premier surlignement)</string>
+  <string name="number_of_highlights">Cases surlign&#xe9;es:</string>
+  <string name="solved_with_basic_methods1">Cases r&#xe9;solvable avec</string>
+  <string name="solved_with_basic_methods2">les m&#xe9;thodes de base:</string> 
+  <string name="show_on_header">Montrer sur l\'en-t&#xea;te</string>
+  <string name="info_reset_to_error">Retour &#xe0; la premi&#xe8;re erreur</string>
+  <string name="translation_to_chinese">Traduction en chinoix par <a href="http://goapk.com">goapk.com</a></string>
+
+</resources>

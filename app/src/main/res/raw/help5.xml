@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<style type="text/css">
+body {
+  color: #888888;
+  font-size: smaller;
+}
+p#title {
+  margin-top: 20px;
+  font-size: larger;
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #888888;
+}
+p#desc {
+  font-style: italic;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px dotted #888888;
+}
+ul {
+  margin: 5px;
+  padding-left: 15px;
+}
+li div.more {
+  font-style: italic;
+  font-size: smaller;
+}
+</style>
+</head>
+<body>
+<!--<p id="title">Sudoku</p>-->
+<p id="desc">
+  When basic solving methods aren't enough
+</p>
+<p id="p1">When you are stuck, you can go to the menu and long press on the <i>"Solution"</i> option.
+ This will give you three options:</p>
+<ul>
+  <li>Solve the complete grid.</li>
+  <li>Solve only the selected cell.</li>
+  <li>Solve the next cell.
+    <div class="more">The application will use the basic solving methods to find a cell that is
+    easy to solve and return the solution for that cell.<br/>
+    If no cell can be solved using only the basic solving methods, it displays a message saying
+    so.</div></li>
+</ul>
+<p id="p2">If you don't want to ask for solutions, you also have the option of "branching".
+ When you keep your finger pressed on a digit on the state line, the overlay cycles thru two
+ states: normal and highlighted. If you release your finger when it is highlighted, that cell
+ will be highlighted on the grid. You can then keep solving the grid cell by cell, until you
+ realize that the branching value was incorrect. When that's the case, you can go to the menu and
+ long press the <i>"Reset"</i> option. From there, you can select to reset
+ <i>"All cells set after the last highlight"</i>. It will then revert all changes made after the
+ last branching, select the cell where that branching occured, and cross the incorrect digit
+ off the state line.</p>
+</body>
+</html>

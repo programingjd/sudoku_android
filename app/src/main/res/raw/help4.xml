@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<style type="text/css">
+body {
+  color: #888888;
+  font-size: smaller;
+}
+p#title {
+  margin-top: 20px;
+  font-size: larger;
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #888888;
+}
+p#desc {
+  font-style: italic;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px dotted #888888;
+}
+</style>
+</head>
+<body>
+<!--<p id="title">Sudoku</p>-->
+<p id="desc">
+  Dealing with errors
+</p>
+<p id="p1">
+You can check if you made errors by going to the menu, and then doing a long press on the
+ <i>"Help"</i> option. This brings up another menu with three options. Selecting the last one
+ (<i>"Current sudoku information"</i>) will show the difficulty of the current grid and the number
+ of errors.
+</p>
+<p id="p2">
+You can revert all the changes you have made after the first error by going to the menu, and then
+ doing a long press on the <i>"Reset"</i> option. This brings up another menu with four options.
+ Selecting the last one (<i>"All cells set after the first error"</i>) will revert the changes,
+ select the cell that had the wrong digit, and cross that digit off the state line.
+ If there are no errors, a message will say so.
+</p>
+<p id="p3">
+You can also reset the whole grid, or select a cell and reset only that one.
+ Those options are accessed from the <i>"Reset"</i> menu.
+</p>
+</body>
+</html>

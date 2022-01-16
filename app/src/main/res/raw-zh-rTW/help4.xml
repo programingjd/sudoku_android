@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<style type="text/css">
+body {
+  color: #888888;
+  font-size: smaller;
+}
+p#title {
+  margin-top: 20px;
+  font-size: larger;
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #888888;
+}
+p#desc {
+  font-style: italic;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px dotted #888888;
+}
+</style>
+</head>
+<body>
+
+<p xmlns="" id="desc">
+  錯誤處理
+</p>
+<p xmlns="" id="p1">
+通過按下Menu鍵，然後在<i>"說明"</i>選項上長按，您可以檢查您是否遇到了一個錯誤。長按後會出現含三個選項的選單。選取最後一個(<i>"目前數獨訊息"</i>)將會顯示目前難度大九宮格的訊息和錯誤的數量。
+</p>
+<p xmlns="" id="p2">
+您可以復歸發生第一個錯誤後您所做的所有修改，在<i>"重設"</i>選單上長按。然後會出現含四個選項的選單。
+ 選取最後一個(<i>"重設第一個錯誤之後的所有單元"</i>)則將復歸修改，然後選取的單元即填入了一個錯誤的數字，將從狀態行上被叉掉。
+ 如果沒有錯誤，那麼將會出現一個提示訊息方塊。
+</p>
+<p xmlns="" id="p3">
+您也可以重設整個大九宮格，或者近重設選取的單元。選項可以從<i>"重設"</i>選單中存取到。</p>
+</body>
+</html>

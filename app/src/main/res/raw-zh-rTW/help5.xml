@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<style type="text/css">
+body {
+  color: #888888;
+  font-size: smaller;
+}
+p#title {
+  margin-top: 20px;
+  font-size: larger;
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #888888;
+}
+p#desc {
+  font-style: italic;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px dotted #888888;
+}
+ul {
+  margin: 5px;
+  padding-left: 15px;
+}
+li div.more {
+  font-style: italic;
+  font-size: smaller;
+}
+</style>
+</head>
+<body>
+
+<p xmlns="" id="desc">
+  當基本的解決方法不足以解答時
+</p>
+<p xmlns="" id="p1">當您被困住時，您可以按Menu鍵，然後在<i>"解法"</i>選項上長按。
+然後就會給您提供三個選項：</p>
+<ul xmlns="">
+  <li>解出這個大九宮格。</li>
+  <li>僅解出選取單元。</li>
+  <li>解出下一單元。
+    <div class="more">如果某單元通過基本的解決方法可以解決，那麼程式將會返回該單元的數字。<br/>
+    如果沒有哪個單元可以通過基本的解決方法解決，那麼將會出現一個提示訊息方塊。</div></li>
+</ul>
+<p xmlns="" id="p2">如果您不想尋求解答，您也擁有一個選項"分支".
+ 當您的手指按在狀態行上的一個數字時，該數字會在兩種狀態間循環切換：正常和高亮。如果當它是高亮狀態時您放開了手指，則這個單元會在大九宮格上以高亮顯示。
+您可以繼續一個一個單元的解決大九宮格，知道您發現 是不正確的。當出現這種狀態時，您可以按下Menu鍵然後在<i>"重設"</i>選項上長按。在這，您可以選取<i>"重設最後高亮之後的所有單元"</i>以重設。然後它會復歸該分支的所有修改，選取分支的開始單元，然後將該不正確的數字從狀態行上叉掉。</p>
+</body>
+</html>

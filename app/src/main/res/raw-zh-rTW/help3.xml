@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<style type="text/css">
+body {
+  color: #888888;
+  font-size: smaller;
+}
+p#title {
+  margin-top: 20px;
+  font-size: larger;
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #888888;
+}
+p#desc {
+  font-style: italic;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px dotted #888888;
+}
+img.graphic {
+  margin-left: 5px;
+  margin-bottom: 5px;
+}
+p#p1 {
+  margin: 0px;
+  padding: 0px;
+  float: right;
+  clear: both;
+}
+</style>
+</head>
+<body>
+
+<p xmlns="" id="desc">
+  遊戲操控
+</p>
+<p xmlns="" id="p1">
+  <img src="file:///android_asset/start_grid.png" class="graphic" alt="Starting grid"/>
+  <br/>
+  <img src="file:///android_asset/selected.png" class="graphic" alt="Selected pre-assigned cell"/>
+  <br/>
+  <img src="file:///android_asset/selected2.png" class="graphic" alt="Selected user-assigned cell"/>  
+</p>
+<p xmlns="" id="p2">
+預填入的數字將顯示為粗體高白亮。<br/>
+您可以點擊一個單元以選取它。一列數字便會靠著大九宮格顯示出來，即為該單元的狀態行。<br/>
+當您的手指按在大九宮格上並移動，那在您拿開手指之前，選取單元會隨著更新。在大九宮格之外的位置點擊，就可以簡單的放棄選取。<br/>
+在單元中填入數字，只需點擊狀態行上對應的數字。
+</p>
+</body>
+</html>

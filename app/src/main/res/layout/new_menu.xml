@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              android:orientation="vertical"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content">
+  <include android:id="@+id/difficulty_new_menu" layout="@layout/difficulty_menu"/>
+  <LinearLayout android:orientation="horizontal"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:background="@android:drawable/bottom_bar">
+    <Button android:id="@+id/positive"
+            android:text="@string/ok"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_marginTop="5dip"
+            android:layout_weight="1"/>
+    <Button android:id="@+id/negative"
+            android:text="@string/cancel"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_marginTop="5dip"
+            android:layout_weight="1"/>
+  </LinearLayout>
+</LinearLayout>

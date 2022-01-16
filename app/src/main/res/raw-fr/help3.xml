@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<style type="text/css">
+body {
+  color: #888888;
+  font-size: smaller;
+}
+p#title {
+  margin-top: 20px;
+  font-size: larger;
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #888888;
+}
+p#desc {
+  font-style: italic;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px dotted #888888;
+}
+img.graphic {
+  margin-left: 5px;
+  margin-bottom: 5px;
+}
+p#p1 {
+  margin: 0px;
+  padding: 0px;
+  float: right;
+  clear: both;
+}
+</style>
+</head>
+<body>
+<!--<p id="title">Sudoku</p>-->
+<p id="desc">
+  Contr&#xf4;les du jeu
+</p>
+<p id="p1">
+  <img src="file:///android_asset/start_grid.png" class="graphic" alt="Grille de d&#xe9;part"/>
+  <br/>
+  <img src="file:///android_asset/selected.png" class="graphic" alt="Case s&#xe9;lectionn&#xe9;e"/>
+  <br/>
+  <img src="file:///android_asset/selected2.png" class="graphic" alt="Case s&#xe9;lectionn&#xe9;e"/>  
+</p>
+<p id="p2">
+Les chiffres pr&#xe9;-assign&#xe9;s sont de couleur claire et affich&#xe9;s en gras.<br/>
+On s&#xe9;lectionne une case en appuyant dessus. Une ligne de chiffre apparait alors, montrant
+ l'&#xe9;tat de cette case.
+ Lorsqu'on laisse le doigt appuy&#xe9; sur la grille, la s&#xe9;lection se met &#xe0; jour quand on
+ bouge le doigt, jusqu'&#xe0; ce que l'on relache.<br/>
+ Pour supprimer la s&#xe9;lection, il suffit d'appuyer en dehors de la grille.<br/>
+On assigne un chiffre &#xe0; la case s&#xe9;lectionn&#xe9;e en appuyant sur le chiffre en question au
+ niveau de la ligne d'&#xe9;tat.
+</p>
+</body>
+</html>

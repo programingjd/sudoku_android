@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<style type="text/css">
+body {
+  color: #888888;
+  font-size: smaller;
+}
+p#title {
+  margin-top: 20px;
+  font-size: larger;
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #888888;
+}
+p#desc {
+  font-style: italic;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px dotted #888888;
+}
+img.graphic {
+  float: right;
+  clear: both;
+  margin-left: 5px;
+}
+</style>
+</head>
+<body>
+<!--<p id="title">Sudoku</p>-->
+<p id="desc">
+  Basic solving methods
+</p>
+<p id="p1">
+There are two basic methods to solve a sudoku.<br/>
+<br/>
+The first method is to look at all the empty cells one by one.
+For a specific cell, you can rule out all the digits that have already been assigned to the same
+ row, column or subgrid.<br/>
+<br/>
+The second method is to look at each entity (row, column and subgrid) and its missing digits.
+Each missing digit belongs to one of the empty cells of the entity. You can rule out some of
+ them by looking at the digits already assigned to their row, column and subgrid.
+</p>
+</body>
+</html>

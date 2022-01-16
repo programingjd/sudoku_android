@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<style type="text/css">
+body {
+  color: #888888;
+  font-size: smaller;
+}
+p#title {
+  margin-top: 20px;
+  font-size: larger;
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #888888;
+}
+p#desc {
+  font-style: italic;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px dotted #888888;
+}
+</style>
+</head>
+<body>
+<!--<p id="title">Sudoku</p>-->
+<p id="desc">
+  Gestion des erreurs
+</p>
+<p id="p1">
+Pour v&#xe9;rifier si la grille contient des erreurs, on peut utiliser le menu et s&#xe9;lectionner
+ l'option <i>"Aide"</i> (presser longtemps). Trois options sont alors disponibles. La derni&#xe8;re
+ (<i>"Information sur le sudoku courrant"</i>) ouvre un dialogue qui montre le niveau de
+ difficult&#xe9; de la grille et le nombre d'erreurs.
+</p>
+<p id="p2">
+Pour annuler tous les changements depuis la premi&#xe8;re erreur, on peut utiliser le menu et
+ s&#xe9;lectionner l'option <i>"R&#xe9;initialiser"</i> (presser longtemps). Quatre options sont
+ alors disponibles. La derni&#xe8;re (<i>"Les cases remplies apr&#xe8;s la premi&#xe8;re
+ erreur"</i>) va annuler les changements, s&#xe9;lectionner la case qui contenait l'erreur et faire
+ une croix sur le chiffre incorrect sur la ligne de statut. Si il n'y a pas d'erreur, un message
+ le dira.
+</p>
+<p id="p3">
+On peut aussi r&#xe9;initialiser la grille en entier, ou on peut s&#xe9;lectionner une case et
+ r&#xe9;initialiser juste celle la.
+ Ces options sont disponibles &#xe1; partir du menu <i>"R&#xe9;initialiser"</i>.
+</p>
+</body>
+</html>

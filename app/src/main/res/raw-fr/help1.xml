@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<style type="text/css">
+body {
+  color: #888888;
+  font-size: smaller;
+}
+p#title {
+  margin-top: 20px;
+  font-size: larger;
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #888888;
+}
+p#desc {
+  font-style: italic;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px dotted #888888;
+}
+img.graphic {
+  float: right;
+  clear: both;
+  margin-left: 5px;
+}
+</style>
+</head>
+<body>
+<!--<p id="title">Sudoku</p>-->
+<p id="desc">
+  R&#xe8;gles du jeu
+</p>
+<p id="par1">
+<img src="file:///android_asset/entities.png" class="graphic" alt="Entit&#xe9;s"/>
+Un sudoku est une grille de 9x9 cases, divis&#xe9;e en neuf sous-grilles de 3x3 cases.
+Toutes les cases doivent &#xea;tre remplies avec un chiffre, de 1&#xa0;&#xe0;&#xa0;9.<br/>
+Chaque case appartient &#xe0; trois differentes entit&#xe9;s: une ligne, une colonne et une
+ sous-grille.<br/>
+Chacune de ces entit&#xe9;s ne peut contenir le m&#xea;me chiffre qu'une seule fois.
+Ces contraintes d&#xe9;finissent les r&#xe8;gles du sudoku.
+</p>
+<p id="par2">
+<img src="file:///android_asset/solved.png" class="graphic" alt="Grille r&#xe9;solue"/>
+Au d&#xe9;part, certaines cases sont d&#xe9;j&#xe0; assign&#xe9;es un chiffre.
+Ces chiffres sont plac&#xe9;s de telle fa&#xe7;on qu'il n'y a qu'une seule fa&#xe7;on de remplir
+la grille en entier en respectant les r&#xe8;gles.<br/>
+Le but du jeu est de r&#xe9;soudre la grille en remplissant toutes les cases avec le chiffre
+ appropri&#xe9;.
+</p>
+</body>
+</html>

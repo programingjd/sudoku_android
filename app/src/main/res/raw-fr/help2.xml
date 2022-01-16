@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<style type="text/css">
+body {
+  color: #888888;
+  font-size: smaller;
+}
+p#title {
+  margin-top: 20px;
+  font-size: larger;
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #888888;
+}
+p#desc {
+  font-style: italic;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px dotted #888888;
+}
+img.graphic {
+  float: right;
+  clear: both;
+  margin-left: 5px;
+}
+</style>
+</head>
+<body>
+<!--<p id="title">Sudoku</p>-->
+<p id="desc">
+  M&#xe9;thodes de r&#xe9;solution de base.
+</p>
+<p id="p1">
+Il y a deux m&#xe9;thodes de bases pour r&#xe9;soudre un sudoku.<br/>
+<br/>
+La premi&#xe8;re m&#xe9;thode consiste &#xe0; regarder toutes les cases vides une par une.
+Pour une case donn&#xe9;e, on peut &#xe9;liminer tous les chiffres qui ont d&#xe9;j&#xe0;
+ &#xe9;t&#xe9; assign&#xe9;s dans la m&#xea;me ligne, la m&#xea;me colonne ou la m&#xea;me
+ sous-grille.<br/>
+<br/>
+La seconde m&#xe9;thode consiste &#xe0; regarder les chiffres manquant dans chaque entit&#xe9;
+(ligne, colonne ou sous-grille).
+Chaque chiffre manquant appartient &#xe0; une des cases vides de cette entit&#xe9;. On peut
+ &#xe9;liminer certaines de ces cases en regardant les chiffres qui ont d&#xe9;j&#xe0; &#xe9;t&#xe9;
+ assign&#xe9;s dans leur ligne, colonne et sous-grille.
+</p>
+</body>
+</html>

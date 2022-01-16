@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<style type="text/css">
+body {
+  color: #888888;
+  font-size: smaller;
+}
+p#title {
+  margin-top: 20px;
+  font-size: larger;
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #888888;
+}
+p#desc {
+  font-style: italic;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px dotted #888888;
+}
+img.graphic {
+  margin-left: 5px;
+  margin-bottom: 5px;
+}
+p#p1 {
+  margin: 0px;
+  padding: 0px;
+  float: right;
+  clear: both;
+}
+</style>
+</head>
+<body>
+<!--<p id="title">Sudoku</p>-->
+<p id="desc">
+  Game controls
+</p>
+<p id="p1">
+  <img src="file:///android_asset/start_grid.png" class="graphic" alt="Starting grid"/>
+  <br/>
+  <img src="file:///android_asset/selected.png" class="graphic" alt="Selected pre-assigned cell"/>
+  <br/>
+  <img src="file:///android_asset/selected2.png" class="graphic" alt="Selected user-assigned cell"/>  
+</p>
+<p id="p2">
+Pre-assigned digits are displayed in bold and in a bright white color.<br/>
+You can select a cell by pressing on it. A line of digits then appears next to the grid,
+ showing the state of that cell.<br/>
+When you press and move your finger on the grid, the selection keeps updating until you release.
+To remove the selection, you can simply press anywhere outside the grid.<br/>
+You assign a digit to a cell by pressing that digit on the state line.
+</p>
+</body>
+</html>

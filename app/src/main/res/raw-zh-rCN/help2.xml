@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<style type="text/css">
+body {
+  color: #888888;
+  font-size: smaller;
+}
+p#title {
+  margin-top: 20px;
+  font-size: larger;
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #888888;
+}
+p#desc {
+  font-style: italic;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px dotted #888888;
+}
+img.graphic {
+  float: right;
+  clear: both;
+  margin-left: 5px;
+}
+</style>
+</head>
+<body>
+
+<p xmlns="" id="desc">
+  基本的解决方法
+</p>
+<p xmlns="" id="p1">
+一共有两种基本的方法解决一个数独。<br/>
+<br/>
+第一种方法就是一个一个的查看所有的空单元。对于一个特殊的单元，您可以根据该行、该列或者该小九宫格中存在的数字来排除不合适的。<br/>
+<br/>
+第二种方法就是查看每个归属形式(行、列、小九宫格)以及它们中缺失的数字。每个缺失的数字都属于归属形式中的某一个空单元。您可以通过该空单元所处的行、列、小九宫格中已填入的数字来排除不合适的。
+</p>
+</body>
+</html>

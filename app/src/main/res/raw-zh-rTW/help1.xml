@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<style type="text/css">
+body {
+  color: #888888;
+  font-size: smaller;
+}
+p#title {
+  margin-top: 20px;
+  font-size: larger;
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #888888;
+}
+p#desc {
+  font-style: italic;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px dotted #888888;
+}
+img.graphic {
+  float: right;
+  clear: both;
+  margin-left: 5px;
+}
+</style>
+</head>
+<body>
+
+<p xmlns="" id="desc">
+  遊戲規則
+</p>
+<p xmlns="" id="par1">
+<img src="file:///android_asset/entities.png" class="graphic" alt="Grid entities"/>
+數獨是一個有9x9個單元的大九宮格，分割成9個有3x3個單元的小九宮格。每個單元中都必須填入1到9間的某個數。<br/>
+每個單元屬於三種不同的歸屬形式：橫列、縱列以及一個小九宮格。<br/>
+而每種歸屬形式中，同一個數字只允許出現一個。這些就是遊戲中強制規定的規則。
+</p>
+
+<p xmlns="" id="par2">
+<img src="file:///android_asset/solved.png" class="graphic" alt="Solved grid"/>
+在最開始，九宮格上的單元中會已經先填入了一些數字。這些數字這樣放置就是為了在不打破遊戲規則的情況下只有一種解決方法。<br/>
+遊戲的目標就是在所有那些留空的單元上填入適當的數字。
+</p>
+</body>
+</html>

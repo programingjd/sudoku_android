@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <color name="transparent">#00000000</color>
+  <color name="menu_dim">#88000000</color>
+  <color name="menu_border">#888888</color>
+  <color name="menu_disabled">#66444444</color>
+  <color name="menu_foreground">#ff444444</color>
+  <color name="menu_background">#ffdddddd</color>
+  <color name="menu_footer_foreground">#ffdddddd</color>
+  <color name="menu_footer_background">#ff444444</color>
+  <color name="grid_foreground_dark">#ffaaaaaa</color>
+  <color name="grid_background_dark">#ff000000</color>
+  <color name="grid_selection_dark">#ffffffff</color>
+  <color name="grid_border_dark">#ffdddddd</color>
+  <color name="grid_highlight_dark">#ff444444</color>
+  <color name="grid_foreground_bright">#ff555555</color>
+  <color name="grid_background_bright">#ffffffff</color>
+  <color name="grid_selection_bright">#ff000000</color>
+  <color name="grid_border_bright">#ff222222</color>
+  <color name="grid_highlight_bright">#ffbbbbbb</color>
+  <color name="grid_foreground_fancy">#ff32425e</color>
+  <color name="grid_background_fancy">#ffeee8b8</color>
+  <color name="grid_selection_fancy">#ff56007e</color>
+  <color name="grid_border_fancy">#ff222222</color>
+  <color name="grid_highlight_fancy">#ffbef7cd</color>  
+</resources>

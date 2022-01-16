@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<style type="text/css">
+body {
+  color: #888888;
+  font-size: smaller;
+}
+p#title {
+  margin-top: 20px;
+  font-size: larger;
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #888888;
+}
+p#desc {
+  font-style: italic;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px dotted #888888;
+}
+ul {
+  margin: 5px;
+  padding-left: 15px;
+}
+li div.more {
+  font-style: italic;
+  font-size: smaller;
+}
+</style>
+</head>
+<body>
+<!--<p id="title">Sudoku</p>-->
+<p id="desc">
+  Quand les m&#xe9;thodes de base ne suffisent pas
+</p>
+<p id="p1">Le menu <i>"Solution"</i> peut &#xea;tre utilis&#xe9; pour demander de l'aide de trois
+ fa&#xe7;ons differentes:</p>
+<ul>
+  <li>R&#xe9;soudre la grille compl&#xe8;te.</li>
+  <li>R&#xe9;soudre la case s&#xe9;lectionn&#xe9;e.</li>
+  <li>R&#xe9;soudre la case suivante.
+    <div class="more">L'application va utiliser les m&#xe9;thodes de base pour trouver une case
+    facile a r&#xe9;soudre et retournera la solution pour cette case.<br/>
+    Si aucune case ne peut &#xea;tre r&#xe9;solue en utilisant seulement les m&#xe9;thodes de bases,
+    un message le dira.</div></li>
+</ul>
+<p id="p2">Plut&#xf4;t que de demander une solution, on peut aussi "brancher".
+ Lorsque l'on garde le doigt appuy&#xe9; sur un chiffre sur la ligne de statut, la sur-imposition
+ alterne entre deux &#xe9;tats: normal et surlign&#xe9;. Si on relache le doigt lorsque l'&#xe9;tat
+ est surlign&#xe9;, la case devient alors surlign&#xe9;e au niveau de la grille. On peut ensuite
+ continuer &#xe1; r&#xe9;soudre la grille case par case jusqu'&#xe1; ce que l'on se rende compte que
+ la valeur choisie au branchement &#xe9;tait incorrecte. Dans ce cas, on peut utiliser le menu
+ et appuyer longtemps sur l'option "R&#xe9;initialiser". De l&#xe1;, on peut choisir l'option
+ <i>"Les cases remplies apr&#xe8;s la derni&#xe8;re case surlign&#xe9;e"</i>. Cette option va
+ annuler tous les changements fait depuis le dernier branchement, s&#xe9;lectionner la case
+ o&#xfa; ce branchement a &#xe9;t&#xe9; fait, et faire une croix sur le chiffre incorrect sur la
+ ligne de statut.</p>
+</body>
+</html>

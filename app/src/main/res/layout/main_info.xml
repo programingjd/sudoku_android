@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              android:orientation="vertical"
+              android:layout_width="fill_parent"
+              android:layout_height="fill_parent">
+  <TextView android:id="@+id/infoHeader"
+          android:text="@string/grid"
+          android:textSize="14dip"
+          android:textStyle="bold"
+          android:layout_width="fill_parent"
+          android:layout_height="@dimen/header_height"
+          android:paddingLeft="5dip"
+          android:paddingRight="10dip"
+          android:drawableLeft="@drawable/arrow_left_black"
+          android:textColor="@color/grid_foreground_bright"
+          android:background="@color/grid_background_bright"
+          android:gravity="left"/>
+  <TableLayout android:id="@+id/infoTable"
+               android:orientation="vertical"
+               android:layout_width="fill_parent"
+               android:layout_height="fill_parent"
+               android:stretchColumns="2"
+               android:background="@color/grid_background_bright">
+    <TableRow android:layout_marginTop="15dip">
+      <TextView android:id="@+id/difficulty_index_label"
+                android:layout_column="1"
+                android:text="@string/difficulty_index"
+                android:textSize="20dip"
+                android:textColor="@color/grid_foreground_bright"
+                android:paddingLeft="5dip"
+                android:gravity="left"/>
+      <TextView android:id="@+id/difficulty_index_value"
+                android:layout_column="2"
+                android:text="@string/difficulty1"
+                android:textSize="16dip"
+                android:textColor="@color/grid_foreground_bright"
+                android:textStyle="bold"
+                android:paddingRight="5dip"
+                android:gravity="right"/>
+    </TableRow>
+    <TableRow android:layout_marginTop="5dip">
+      <TextView android:id="@+id/difficulty_label"
+                android:layout_column="1"
+                android:text="@string/difficulty"
+                android:textSize="20dip"
+                android:textColor="@color/grid_foreground_bright"
+                android:paddingLeft="5dip"
+                android:gravity="left"/>
+      <TextView android:id="@+id/difficulty_value"
+                android:layout_column="2"
+                android:text="1"
+                android:textSize="20dip"
+                android:textColor="@color/grid_foreground_bright"
+                android:textStyle="bold"
+                android:paddingRight="5dip"
+                android:gravity="right"/>
+    </TableRow>
+    <TableRow android:layout_marginTop="5dip">
+      <TextView android:id="@+id/predefined_label"
+                android:layout_column="1"
+                android:text="@string/number_of_predefined"
+                android:textSize="20dip"
+                android:textColor="@color/grid_foreground_bright"
+                android:paddingLeft="5dip"
+                android:gravity="left"/>
+      <TextView android:id="@+id/predefined_value"
+                android:layout_column="2"
+                android:text="0"
+                android:textSize="20dip"
+                android:textColor="@color/grid_foreground_bright"
+                android:textStyle="bold"
+                android:paddingRight="5dip"
+                android:gravity="right"/>
+    </TableRow>
+    <TableRow android:layout_marginTop="5dip">
+      <TextView android:id="@+id/highlights_label"
+                android:layout_column="1"
+                android:text="@string/number_of_highlights"
+                android:textSize="20dip"
+                android:textColor="@color/grid_foreground_bright"
+                android:paddingLeft="5dip"
+                android:gravity="left"/>
+      <TextView android:id="@+id/highlights_value"
+                android:layout_column="2"
+                android:text="0"
+                android:textSize="20dip"
+                android:textColor="@color/grid_foreground_bright"
+                android:textStyle="bold"
+                android:paddingRight="5dip"
+                android:gravity="right"/>
+    </TableRow>
+    <TableRow android:layout_marginTop="5dip">
+      <TextView android:id="@+id/errors_before_highlights_label1"
+                android:layout_column="1"
+                android:text="@string/number_of_errors"
+                android:textSize="20dip"
+                android:textColor="@color/grid_foreground_bright"
+                android:paddingLeft="5dip"
+                android:gravity="left"/>
+      <TextView android:id="@+id/errors_before_highllights_value"
+                android:layout_column="2"
+                android:text="0"
+                android:textSize="20dip"
+                android:textColor="@color/grid_foreground_bright"
+                android:textStyle="bold"
+                android:paddingRight="5dip"
+                android:gravity="right"/>
+    </TableRow>
+    <TableRow>
+      <TextView android:id="@+id/errors_before_highlights_label2"
+                android:layout_column="1"
+                android:layout_span="2"
+                android:text="@string/before_highlight"
+                android:textSize="20dip"
+                android:textColor="@color/grid_foreground_bright"
+                android:paddingLeft="5dip"
+                android:gravity="left"/>
+    </TableRow>
+    <TableRow>
+      <CheckBox android:id="@+id/show_errors_before_highlights_on_header"
+                android:layout_column="1"
+                android:layout_span="2"
+                android:text="@string/show_on_header"
+                android:textSize="20dip"
+                android:textColor="@color/grid_foreground_bright"
+                android:gravity="left|center_vertical"/>
+    </TableRow>
+    <TableRow android:layout_marginTop="2dip">
+      <TextView android:id="@+id/errors_label"
+                android:layout_column="1"
+                android:text="@string/number_of_errors"
+                android:textSize="20dip"
+                android:textColor="@color/grid_foreground_bright"
+                android:paddingLeft="5dip"
+                android:gravity="left"/>
+      <TextView android:id="@+id/errors_value"
+                android:layout_column="2"
+                android:text="@string/show"
+                android:textSize="20dip"
+                android:textColor="@color/grid_foreground_bright"
+                android:textStyle="bold"
+                android:paddingRight="5dip"
+                android:gravity="right"/>
+    </TableRow>
+    <TableRow>
+      <CheckBox android:id="@+id/show_errors_on_header"
+                android:layout_column="1"
+                android:layout_span="2"
+                android:text="@string/show_on_header"
+                android:textSize="20dip"
+                android:textColor="@color/grid_foreground_bright"
+                android:gravity="left|center_vertical"/>
+    </TableRow>
+    <!--
+    <TableRow android:layout_marginTop="2dip">
+      <TextView android:id="@+id/info_reset_to_error"
+                android:layout_column="1"
+                android:layout_span="2"
+                android:text="@string/info_reset_to_error"
+                android:textSize="20dip"
+                android:textColor="#ff0000ff"
+                android:paddingRight="5dip"
+                android:gravity="right"/>
+    </TableRow>
+    -->
+    <TableRow android:layout_marginTop="5dip">
+      <TextView android:id="@+id/basic_methods_label1"
+                android:layout_column="1"
+                android:layout_span="2"
+                android:text="@string/solved_with_basic_methods1"
+                android:textSize="20dip"
+                android:textColor="@color/grid_foreground_bright"
+                android:paddingLeft="5dip"
+                android:gravity="left"/>
+    </TableRow>
+    <TableRow>
+      <TextView android:id="@+id/basic_methods_label2"
+                android:layout_column="1"
+                android:text="@string/solved_with_basic_methods2"
+                android:textSize="20dip"
+                android:textColor="@color/grid_foreground_bright"
+                android:paddingLeft="5dip"
+                android:gravity="left"/>
+      <TextView android:id="@+id/basic_methods_value"
+                android:layout_column="2"
+                android:text="@string/show"
+                android:textSize="20dip"
+                android:textColor="@color/grid_foreground_bright"
+                android:textStyle="bold"
+                android:paddingRight="5dip"
+                android:gravity="right"/>
+    </TableRow>
+    <TableRow>
+      <CheckBox android:id="@+id/show_basic_methods_on_header"
+                android:layout_column="1"
+                android:layout_span="2"
+                android:text="@string/show_on_header"
+                android:textSize="20dip"
+                android:textColor="@color/grid_foreground_bright"
+                android:gravity="left|center_vertical"/>
+    </TableRow>
+  </TableLayout>
+</LinearLayout>

@@ -1,0 +1,16 @@
+<resources>
+  <dimen name="onedp">1dip</dimen>
+  <dimen name="twodp">2dip</dimen>
+  <dimen name="threedp">3dip</dimen>
+  <dimen name="fourdp">4dip</dimen>
+  <dimen name="fivedp">5dip</dimen>
+  <dimen name="grid_padding_left">3dip</dimen>
+  <dimen name="grid_padding_right">3dip</dimen>
+  <dimen name="grid_padding_top">3dip</dimen>
+  <dimen name="grid_padding_bottom">12dip</dimen>
+  <dimen name="line_padding">10dip</dimen>
+  <dimen name="cell_size">31dip</dimen>
+  <dimen name="text_size">26dip</dimen>
+  <dimen name="selected_text_size">44dip</dimen>
+  <dimen name="header_height">16dip</dimen>
+</resources>

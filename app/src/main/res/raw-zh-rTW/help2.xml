@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<style type="text/css">
+body {
+  color: #888888;
+  font-size: smaller;
+}
+p#title {
+  margin-top: 20px;
+  font-size: larger;
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #888888;
+}
+p#desc {
+  font-style: italic;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px dotted #888888;
+}
+img.graphic {
+  float: right;
+  clear: both;
+  margin-left: 5px;
+}
+</style>
+</head>
+<body>
+
+<p xmlns="" id="desc">
+  基本的解決方法
+</p>
+<p xmlns="" id="p1">
+一共有兩種基本的方法解決一個數獨。<br/>
+<br/>
+第一種方法就是一個一個的檢視所有的空單元。對於一個特殊的單元，您可以根據該行、該列或者該小九宮格中存在的數字來排除不合適的。<br/>
+<br/>
+第二種方法就是檢視每個歸屬形式(行、列、小九宮格)以及它們中缺失的數字。每個缺失的數字都屬於歸屬形式中的某一個空單元。您可以通過該空單元所處的行、列、小九宮格中已填入的數字來排除不合適的。
+</p>
+</body>
+</html>

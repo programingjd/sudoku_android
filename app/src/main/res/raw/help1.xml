@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<style type="text/css">
+body {
+  color: #888888;
+  font-size: smaller;
+}
+p#title {
+  margin-top: 20px;
+  font-size: larger;
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #888888;
+}
+p#desc {
+  font-style: italic;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px dotted #888888;
+}
+img.graphic {
+  float: right;
+  clear: both;
+  margin-left: 5px;
+}
+</style>
+</head>
+<body>
+<!--<p id="title">Sudoku</p>-->
+<p id="desc">
+  Rules of the game
+</p>
+<p id="par1">
+<img src="file:///android_asset/entities.png" class="graphic" alt="Grid entities"/>
+A sudoku is a grid of 9x9 cells, divided into nine subgrids of 3x3 cells. Every cell must be filled
+ with one digit, from 1&#xa0;to&#xa0;9.<br/>
+Each of those cells belongs to three different entities: a row, a column and a subgrid.<br/>
+Each of those entities can only contain the same digit once. These constraints define the rules of
+ the game.
+</p>
+<p id="par2">
+<img src="file:///android_asset/solved.png" class="graphic" alt="Solved grid"/>
+At the beginning, some cells have their digit already assigned.
+Those digits are placed in such a way that there is only one way to fill the entire grid without
+ breaking the rules.<br/>
+The goal is to solve the grid by filling all the empty cells with the appropriate digit.
+</p>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<style type="text/css">
+body {
+  color: #888888;
+  font-size: smaller;
+}
+p#title {
+  margin-top: 20px;
+  font-size: larger;
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #888888;
+}
+p#desc {
+  font-style: italic;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px dotted #888888;
+}
+</style>
+</head>
+<body>
+
+<p xmlns="" id="desc">
+  出错处理
+</p>
+<p xmlns="" id="p1">
+通过按下Menu键，然后在<i>"帮助"</i>选项上长按，您可以检查您是否遇到了一个错误。长按后会出现含三个选项的菜单。选择最后一个(<i>"当前数独信息"</i>)将会显示当前难度大九宫格的信息和错误的数量。
+</p>
+<p xmlns="" id="p2">
+您可以复归发生第一个错误后您所做的所有修改，在<i>"重置"</i>菜单上长按。然后会出现含四个选项的菜单。
+ 选择最后一个(<i>"重置第一个错误之后的所有单元"</i>)则将复归修改，然后选中的单元即填入了一个错误的数字，将从状态行上被叉掉。
+ 如果没有错误，那么将会出现一个提示消息框。
+</p>
+<p xmlns="" id="p3">
+您也可以重置整个大九宫格，或者近重置选中的单元。选项可以从<i>"重置"</i>菜单中访问到。</p>
+</body>
+</html>
