@@ -120,6 +120,12 @@ public class SudokuActivity extends Activity implements SudokuApplication.MenuLi
     super.onConfigurationChanged(config);
   }
 
+  public void onMenuClicked(View view) {
+    Intent intent = new Intent(this, SudokuMenuActivity.class);
+    //intent.setAction(String.valueOf(getGridOverlayView().getSelectedIndex()));
+    startActivity(intent);
+  }
+
   @Override
   public void onCreate(Bundle bundle) {
     super.onCreate(bundle);
@@ -456,6 +462,9 @@ public class SudokuActivity extends Activity implements SudokuApplication.MenuLi
 
   @Override
   public void onOrientationChanged(Orientation orientation) {
+    if (((SudokuApplication)getApplication()).lockOrientation()) {
+      orientation = Orientation.PORTRAIT;
+    }
     if (_orientation != orientation) {
       _orientation = orientation;
       getGridView().invalidate();

@@ -64,6 +64,7 @@ public class SudokuApplication extends Application {
   private boolean _showErrorsOnHeader = false;
   private boolean _showErrorsBeforeHighlightOnHeader = true;
   private boolean _showBasicMethodsOnHeader = true;
+  private boolean _lockOrientation = false;
 
   private boolean _compressModel = true;
 
@@ -111,6 +112,14 @@ public class SudokuApplication extends Application {
 
   public void setShowBasicMethodsOnHeader(boolean show) {
     _showBasicMethodsOnHeader = show;
+  }
+
+  public boolean lockOrientation() {
+    return _lockOrientation;
+  }
+
+  public void setLockOrientation(boolean lock) {
+    _lockOrientation = lock;
   }
 
   public SudokuModel getSudokuModel() {

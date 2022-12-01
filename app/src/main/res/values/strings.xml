@@ -68,13 +68,14 @@
   <string name="hide">Hide</string>
   <string name="yes">Yes</string>
   <string name="no">No</string>
-  <string name="number_of_predefined">Predefined cells:</string>  
+  <string name="number_of_predefined">Predefined cells:</string>
   <string name="number_of_errors">Errors:</string>
   <string name="before_highlight">(before the first highlight)</string>
   <string name="number_of_highlights">Highlighted cells:</string>
   <string name="solved_with_basic_methods1">Cells can be solved</string>
-  <string name="solved_with_basic_methods2">with basic methods:</string>  
+  <string name="solved_with_basic_methods2">with basic methods:</string>
   <string name="show_on_header">Show on header</string>
+  <string name="lock_orientation">Lock orientation</string>
   <string name="info_reset_to_error"><u>Reset to first error</u></string>
   <string name="translation_to_chinese">Chinese translation by <a href="http://goapk.com">goapk.com</a></string>
 </resources>

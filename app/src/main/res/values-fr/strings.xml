@@ -75,6 +75,7 @@
   <string name="solved_with_basic_methods1">Cases r&#xe9;solvable avec</string>
   <string name="solved_with_basic_methods2">les m&#xe9;thodes de base:</string> 
   <string name="show_on_header">Montrer sur l\'en-t&#xea;te</string>
+  <string name="lock_orientation">Bloquer l\'orientation</string>
   <string name="info_reset_to_error">Retour &#xe0; la premi&#xe8;re erreur</string>
   <string name="translation_to_chinese">Traduction en chinoix par <a href="http://goapk.com">goapk.com</a></string>
 

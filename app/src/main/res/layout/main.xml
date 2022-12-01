@@ -53,14 +53,26 @@
                   android:layout_width="fill_parent"
                   android:layout_height="50dip"
                   android:gravity="bottom">
-      <TextView android:id="@+id/rate"
-                android:layout_width="fill_parent"
-                android:layout_height="fill_parent"
-                android:paddingLeft="5dip"
-                android:paddingRight="5dip"
-                android:gravity="top"
-                android:typeface="normal"
-                android:drawableRight="@drawable/market"/>
+      <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <TextView android:id="@+id/rate"
+          android:layout_width="wrap_content"
+          android:layout_height="fill_parent"
+          android:layout_weight="1"
+          android:paddingLeft="5dip"
+          android:paddingRight="5dip"
+          android:gravity="top"
+          android:typeface="normal"
+          android:drawableRight="@drawable/market"/>
+        <ImageView
+          android:layout_width="wrap_content"
+          android:layout_height="fill_parent"
+          android:layout_weight="1"
+          android:src="@drawable/menu"
+          android:scaleType="center"
+          android:onClick="onMenuClicked"/>
+      </LinearLayout>
 <!--      <LinearLayout android:id="@+id/donate"
                         android:orientation="horizontal"
                         android:layout_width="wrap_content"

@@ -3,6 +3,11 @@
   <style name="Menu" parent="@android:style/Theme.Translucent.NoTitleBar.Fullscreen">
     <item name="android:layout_gravity">fill_horizontal</item>
     <item name="android:layout_width">fill_parent</item>
+<!--    <item name="android:windowBackground">@drawable/transparent</item>-->
+<!--    <item name="android:background">@drawable/transparent</item>-->
+<!--    <item name="android:colorBackgroundCacheHint">@null</item>-->
+<!--    <item name="android:state_accelerated">true</item>-->
+<!--    <item name="android:windowIsTranslucent">true</item>-->
   </style>
   <style name="HelpDialog" parent="@android:style/Theme.Black.NoTitleBar.Fullscreen">
     <item name="android:background">@android:drawable/dark_header</item>

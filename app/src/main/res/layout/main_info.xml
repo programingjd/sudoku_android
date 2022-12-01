@@ -199,5 +199,14 @@
                 android:textColor="@color/grid_foreground_bright"
                 android:gravity="left|center_vertical"/>
     </TableRow>
+    <TableRow>
+      <CheckBox android:id="@+id/lock_orientation"
+        android:layout_column="1"
+        android:layout_span="2"
+        android:text="@string/lock_orientation"
+        android:textSize="20dip"
+        android:textColor="@color/grid_foreground_bright"
+        android:gravity="left|center_vertical"/>
+    </TableRow>
   </TableLayout>
 </LinearLayout>

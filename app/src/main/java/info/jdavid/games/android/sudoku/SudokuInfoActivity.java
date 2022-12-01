@@ -61,6 +61,14 @@ public class SudokuInfoActivity extends Activity {
       }
     });
 
+    final CheckBox lockOrientation =
+      (CheckBox)findViewById(R.id.lock_orientation);
+    viewBasicMethodsOnHeader.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+      public void onCheckedChanged(CompoundButton btn, boolean checked) {
+        app.setLockOrientation(checked);
+      }
+    });
+
     if (_flingDetector == null) {
       _flingDetector = new GestureDetector(this, new GestureDetector.SimpleOnGestureListener() {
         @Override
@@ -219,6 +227,12 @@ public class SudokuInfoActivity extends Activity {
       viewBasicMethodsOnHeader.setBackgroundColor(backgroundColor);
       viewBasicMethodsOnHeader.setTextColor(foregroundColor);
       viewBasicMethodsOnHeader.setChecked(app.showBasicMethodsOnHeader());
+
+      CheckBox lockOrientation =
+        (CheckBox)findViewById(R.id.lock_orientation);
+      viewBasicMethodsOnHeader.setBackgroundColor(backgroundColor);
+      viewBasicMethodsOnHeader.setTextColor(foregroundColor);
+      viewBasicMethodsOnHeader.setChecked(app.lockOrientation());
     }
     catch (Exception e) {
       handleException(e);
