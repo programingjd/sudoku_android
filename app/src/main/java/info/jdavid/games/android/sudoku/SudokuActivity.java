@@ -33,6 +33,7 @@ import android.text.SpannableString;
 import android.text.style.AbsoluteSizeSpan;
 import android.text.style.ForegroundColorSpan;
 import android.text.style.UnderlineSpan;
+import android.util.Log;
 import android.view.Display;
 import android.view.GestureDetector;
 import android.view.KeyEvent;
@@ -44,6 +45,7 @@ import android.view.WindowManager;
 import android.webkit.WebView;
 import android.widget.Button;
 import android.widget.CompoundButton;
+import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.RadioButton;
 import android.widget.SimpleAdapter;
@@ -58,6 +60,7 @@ import info.jdavid.games.android.Orientation;
 import info.jdavid.games.android.OrientationChangeListener;
 import info.jdavid.games.android.ProgressMessageDialog;
 import info.jdavid.games.android.Refreshable;
+import info.jdavid.games.android.handlers.ClockHandler;
 import info.jdavid.games.android.handlers.InvalidateHandler;
 import info.jdavid.games.android.handlers.ProgressHandler;
 import info.jdavid.games.android.handlers.RefreshHandler;
@@ -81,6 +84,8 @@ public class SudokuActivity extends Activity implements SudokuApplication.MenuLi
 
   private ProgressHandler _progressHandler = null;
   private SelectHandler _selectHandler = null;
+
+  private ClockHandler _clockHandler = null;
 
   private ContextOrientationManager _orientationManager = null;
   
@@ -159,6 +164,9 @@ public class SudokuActivity extends Activity implements SudokuApplication.MenuLi
     // For new admob
     //AdManager.setTestDevices( new String[] { AdManager.TEST_EMULATOR } );
     findViewById(R.id.rootView).setBackgroundColor(getBackgroundColor());
+    findViewById(R.id.clockView).setBackgroundColor(getBackgroundColor());
+    ((TextView)findViewById(R.id.clockView)).setTextColor(getForegroundColor());
+    ((ImageView)findViewById(R.id.menuButton)).setImageDrawable(getMenuDrawable());
     TextView infoHeader = (TextView)findViewById(R.id.infoHeader);
     infoHeader.setBackgroundColor(getBackgroundColor());
     infoHeader.setTextColor(getForegroundColor());
@@ -260,6 +268,16 @@ public class SudokuActivity extends Activity implements SudokuApplication.MenuLi
     }
   }
 
+  private void startClock() {
+    final SudokuApplication application = (SudokuApplication)getApplication();
+    _clockHandler.removeCallbacksAndMessages(null);
+    _clockHandler.sendEmptyMessage(application.clock());
+  }
+
+  private void stopClock() {
+    _clockHandler.removeCallbacksAndMessages(null);
+  }
+
   @Override
   public void onResume() {
     super.onResume();
@@ -318,9 +336,15 @@ public class SudokuActivity extends Activity implements SudokuApplication.MenuLi
       _orientationLock.unlock();
     }
 
+    _clockHandler = new ClockHandler(getClockView());
+    _selectHandler = new SelectHandler(getGridOverlayView());
+
     try {
       _invalidateListener = new InvalidateListener();
       SudokuModel model = application.getSudokuModel();
+      if (model.getDifficulty() != 0) {
+        startClock();
+      }
       model.addListener(_invalidateListener);
     }
     catch (Exception e) {
@@ -330,7 +354,6 @@ public class SudokuActivity extends Activity implements SudokuApplication.MenuLi
     final TextView infoHeader = (TextView)findViewById(R.id.infoHeader);
     final Handler updateHandler = new Handler(this.getMainLooper()) {
       public void handleMessage(Message message) {
-
         if (message.obj instanceof Drawable) {
           infoHeader.setCompoundDrawablesWithIntrinsicBounds((Drawable)message.obj, null,
                                                              getArrowDrawable(), null);
@@ -381,10 +404,20 @@ public class SudokuActivity extends Activity implements SudokuApplication.MenuLi
 
   @Override
   public void onPause() {
+    stopClock();
     SudokuApplication application = (SudokuApplication)getApplication();
     SudokuModel model = application.getSudokuModel();
     if (_invalidateListener != null) {
-      model.removeListener(_invalidateListener);            
+      model.removeListener(_invalidateListener);
+      _invalidateListener = null;
+    }
+    if (_clockHandler != null) {
+      _clockHandler.removeCallbacksAndMessages(null);
+      _clockHandler = null;
+    }
+    if (_selectHandler != null) {
+      _selectHandler.removeCallbacksAndMessages(null);
+      _selectHandler = null;
     }
     if (_updateHeaderListener != null) {
       model.removeListener(_updateHeaderListener);
@@ -516,6 +549,9 @@ public class SudokuActivity extends Activity implements SudokuApplication.MenuLi
   public LinearLayout getFrameView() {
     return (LinearLayout)findViewById(R.id.rootView);
   }
+  public TextView getClockView() {
+    return (TextView)findViewById(R.id.clockView);
+  }
 
   public int getGridPaddingLeft() {
     return _gridPaddingLeft;
@@ -591,6 +627,11 @@ public class SudokuActivity extends Activity implements SudokuApplication.MenuLi
       getDrawable(this, ColorScheme.ImageCategory.LIGHTBULB);
   }
 
+  public Drawable getMenuDrawable() {
+    return ColorScheme.getCurrentColorScheme().
+      getDrawable(this, ColorScheme.ImageCategory.MENU);
+  }
+
   public Drawable getErrorDrawable() {
     return getResources().getDrawable(R.drawable.error);
   }
@@ -631,6 +672,7 @@ public class SudokuActivity extends Activity implements SudokuApplication.MenuLi
     }
     else {
       app.setSudokuModel(model);
+      startClock();
     }
   }
 
@@ -660,7 +702,12 @@ public class SudokuActivity extends Activity implements SudokuApplication.MenuLi
             }
           }
           catch (Exception e) {
-            handleException(e);
+            runOnUiThread(new Runnable() {
+              @Override
+              public void run() {
+                handleException(e);
+              }
+            });
           }
         }
       });
@@ -1304,14 +1351,18 @@ public class SudokuActivity extends Activity implements SudokuApplication.MenuLi
             //app.generateNewSudokuModel(difficultyLevel);
           if (model != null) {
             app.setSudokuModel(model);
-            if (_selectHandler == null) {
-              _selectHandler = new SelectHandler(getGridOverlayView());
-            }
+            app.setClock(0);
             _selectHandler.sendEmptyMessage(-1);
+            startClock();
           }
         }
         catch (Exception e) {
-          handleException(e);
+          runOnUiThread(new Runnable() {
+            @Override
+            public void run() {
+              handleException(e);
+            }
+          });
         }
       }
     };
@@ -1540,11 +1591,16 @@ public class SudokuActivity extends Activity implements SudokuApplication.MenuLi
       getCellOverlayView().clearBitmapCache();
       View rootView = findViewById(R.id.rootView);
       rootView.setBackgroundColor(getBackgroundColor());
+      TextView clockView = (TextView)findViewById(R.id.clockView);
+      clockView.setBackgroundColor(getBackgroundColor());
+      clockView.setTextColor(getForegroundColor());
       TextView infoHeader = (TextView)findViewById(R.id.infoHeader);
       infoHeader.setBackgroundColor(getBackgroundColor());
       infoHeader.setTextColor(getForegroundColor());
       infoHeader.setCompoundDrawablesWithIntrinsicBounds(getInfoDrawable(), null,
                                                          getArrowDrawable(), null);
+      ImageView menuButton = (ImageView)findViewById(R.id.menuButton);
+      menuButton.setImageDrawable(getMenuDrawable());
       rootView.invalidate();
     }
     catch (Exception e) {

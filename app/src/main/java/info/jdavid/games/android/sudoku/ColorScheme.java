@@ -10,19 +10,19 @@ public enum ColorScheme {
           R.color.grid_selection_bright, R.color.grid_highlight_bright, R.color.grid_border_bright,
           R.color.grid_foreground_bright, R.color.grid_background_bright },
         new int[] { R.drawable.arrow_right_black, R.drawable.arrow_left_black,
-                    R.drawable.lightbulb_black }),
+                    R.drawable.lightbulb_black, R.drawable.menu_black }),
   DARK(R.string.dark,
        new int[] {
         R.color.grid_selection_dark, R.color.grid_highlight_dark, R.color.grid_border_dark,
         R.color.grid_foreground_dark, R.color.grid_background_dark} ,
       new int[] { R.drawable.arrow_right_white, R.drawable.arrow_left_white,
-                  R.drawable.lightbulb_white }),
+                  R.drawable.lightbulb_white, R.drawable.menu_white }),
   FANCY(R.string.fancy,
         new int[] {
           R.color.grid_selection_fancy, R.color.grid_highlight_fancy, R.color.grid_border_fancy,
           R.color.grid_foreground_fancy, R.color.grid_background_fancy },
         new int[] { R.drawable.arrow_right_black, R.drawable.arrow_left_black,
-                    R.drawable.lightbulb_black });
+                    R.drawable.lightbulb_black, R.drawable.menu_black });
 
   private int[] _colorIds;
   private int[] _imageIds;
@@ -75,7 +75,7 @@ public enum ColorScheme {
   }
 
   public static enum ImageCategory {
-    ARROW_RIGHT, ARROW_LEFT, LIGHTBULB
+    ARROW_RIGHT, ARROW_LEFT, LIGHTBULB, MENU
   }
 
 }

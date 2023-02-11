@@ -44,6 +44,18 @@
                                                        android:layout_height="wrap_content"/>
     </info.jdavid.games.android.sudoku.views.CellOverlayView>
   </LinearLayout>
+  <TextView
+    android:id="@+id/clockView"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:textSize="28dip"
+    android:textStyle="bold"
+    android:typeface="serif"
+    android:textColor="@color/grid_foreground_bright"
+    android:background="@color/grid_background_bright"
+    android:layout_marginTop="14dip"
+    android:layout_marginBottom="14dip"
+    android:gravity="center"/>
   <LinearLayout android:orientation="vertical"
                 android:layout_width="fill_parent"
                 android:layout_height="fill_parent"
@@ -66,10 +78,11 @@
           android:typeface="normal"
           android:drawableRight="@drawable/market"/>
         <ImageView
+          android:id="@+id/menuButton"
           android:layout_width="wrap_content"
           android:layout_height="fill_parent"
           android:layout_weight="1"
-          android:src="@drawable/menu"
+          android:src="@drawable/menu_black"
           android:scaleType="center"
           android:onClick="onMenuClicked"/>
       </LinearLayout>

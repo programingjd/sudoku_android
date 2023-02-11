@@ -6,8 +6,8 @@ android {
     applicationId "info.jdavid.games.android.sudoku"
     minSdkVersion 19
     targetSdkVersion 33
-    versionCode 33
-    versionName "5.0"
+    versionCode 34
+    versionName "6.0"
   }
   buildTypes {
     release {

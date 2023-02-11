@@ -66,6 +66,8 @@ public class SudokuApplication extends Application {
   private boolean _showBasicMethodsOnHeader = true;
   private boolean _lockOrientation = false;
 
+  private int _clock = 0;
+
   private boolean _compressModel = true;
 
   @Override
@@ -120,6 +122,14 @@ public class SudokuApplication extends Application {
 
   public void setLockOrientation(boolean lock) {
     _lockOrientation = lock;
+  }
+
+  public int clock() {
+    return _clock;
+  }
+
+  public void setClock(int clock) {
+    _clock = clock;
   }
 
   public SudokuModel getSudokuModel() {
@@ -402,6 +412,9 @@ public class SudokuApplication extends Application {
         if (_showBasicMethodsOnHeader) {
           config += 100;
         }
+        if (_lockOrientation) {
+          config += 1000;
+        }
         content.put(SavedStateDatabaseHelper.CONFIG_KEY, config);
         cursor = db.rawQuery(SavedStateDatabaseHelper.COUNT_CONFIG_QUERY, null);
         if (cursor == null || !cursor.moveToFirst() || cursor.getInt(0) == 0) {
@@ -417,6 +430,23 @@ public class SudokuApplication extends Application {
           }
           catch (Exception ignored) {}
           db.update(SavedStateDatabaseHelper.CONFIG_TABLE_NAME, content, null, null);
+        }
+        content = new ContentValues();
+        content.put(SavedStateDatabaseHelper.CLOCK_KEY, _clock);
+        cursor = db.rawQuery(SavedStateDatabaseHelper.COUNT_CLOCK_QUERY, null);
+        if (cursor == null || !cursor.moveToFirst() || cursor.getInt(0) == 0) {
+          try {
+            cursor.close();
+          }
+          catch (Exception ignored) {}
+          db.insert(SavedStateDatabaseHelper.CLOCK_TABLE_NAME, null, content);
+        }
+        else {
+          try {
+            cursor.close();
+          }
+          catch (Exception ignored) {}
+          db.update(SavedStateDatabaseHelper.CLOCK_TABLE_NAME, content, null, null);
         }
         content = new ContentValues();
         content.put(SavedStateDatabaseHelper.SETTING_KEY,
@@ -513,6 +543,19 @@ public class SudokuApplication extends Application {
           _showErrorsBeforeHighlightOnHeader = config % 10 == 1;
           _showErrorsOnHeader = config % 100 >= 10;
           _showBasicMethodsOnHeader = config % 1000 >= 100;
+          _lockOrientation = config % 10000 >= 1000;
+          int clock = 0;
+          cursor = db.rawQuery(SavedStateDatabaseHelper.GET_CLOCK_QUERY, null);
+          if (cursor != null) {
+            if (cursor.moveToFirst()) {
+              clock = cursor.getInt(0);
+            }
+            try {
+              cursor.close();
+            }
+            catch (Exception ignored) {}
+          }
+          _clock = clock;
           byte[] bytes = null;
           cursor = db.rawQuery(SavedStateDatabaseHelper.GET_MODEL_QUERY, null);
           if (cursor != null) {
@@ -822,10 +865,12 @@ public class SudokuApplication extends Application {
     public static final String MODEL_TABLE_NAME = "SavedSudokuModel";
     public static final String SCHEME_TABLE_NAME = "SavedColorScheme";
     public static final String CONFIG_TABLE_NAME = "Configuration";
+    public static final String CLOCK_TABLE_NAME = "Clock";
     public static final String SETTINGS_TABLE_NAME = "Settings";
     public static final String MODEL_KEY = "Model";
     public static final String SCHEME_KEY = "Scheme";
     public static final String CONFIG_KEY = "Config";
+    public static final String CLOCK_KEY = "Clock";
     public static final String INDEX_KEY = "CurrentIndex";
     public static final String SETTING_KEY = "Setting";
     public static final String SETTING_VALUE_KEY = "Value";
@@ -844,6 +889,10 @@ public class SudokuApplication extends Application {
       "SELECT Count(" + CONFIG_KEY + ") FROM " + CONFIG_TABLE_NAME;
     public static final String GET_CONFIG_QUERY =
       "SELECT " + CONFIG_KEY + " FROM " + CONFIG_TABLE_NAME + " LIMIT 1";
+    public static final String COUNT_CLOCK_QUERY =
+      "SELECT Count(" + CLOCK_KEY + ") FROM " + CLOCK_TABLE_NAME;
+    public static final String GET_CLOCK_QUERY =
+      "SELECT " + CLOCK_KEY + " FROM " + CLOCK_TABLE_NAME + " LIMIT 1";
     public static final String COUNT_INDEX_QUERY_PREFIX =
       "SELECT Count(" + INDEX_KEY + ") FROM " + INDEX_TABLE_NAME_PREFIX;
     public static final String GET_INDEX_QUERY_PREFIX =
@@ -865,6 +914,8 @@ public class SudokuApplication extends Application {
       "create table " + SCHEME_TABLE_NAME + " (" + SCHEME_KEY + " integer not null)";
     private static final String CREATE_CONFIG_SQL =
       "create table " + CONFIG_TABLE_NAME + " (" + CONFIG_KEY + " integer not null)";
+    private static final String CREATE_CLOCK_SQL =
+      "create table " + CLOCK_TABLE_NAME + " (" + CLOCK_KEY + " integer not null)";
     private static final String CREATE_INDEX_SQL_PREFIX =
       "create table " + INDEX_TABLE_NAME_PREFIX;
     private static final String CREATE_INDEX_SQL_SUFFIX =
@@ -893,6 +944,7 @@ public class SudokuApplication extends Application {
         db.execSQL(CREATE_INDEX_SQL_PREFIX + level.toString() + CREATE_INDEX_SQL_SUFFIX);
       }
       db.execSQL(CREATE_CONFIG_SQL);
+      db.execSQL(CREATE_CLOCK_SQL);
       db.execSQL(CREATE_SETTINGS_SQL);
       _upgraded = true;
       _init = true;
@@ -913,6 +965,9 @@ public class SudokuApplication extends Application {
       }
       if (oldVersion < 20 && newVersion > 19) {
         db.execSQL(CREATE_SETTINGS_SQL);
+      }
+      if (oldVersion < 34 && newVersion > 33) {
+        db.execSQL(CREATE_CLOCK_SQL);
       }
       _upgraded = true;
       _init = true;
