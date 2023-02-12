@@ -270,12 +270,16 @@ public class SudokuActivity extends Activity implements SudokuApplication.MenuLi
 
   private void startClock() {
     final SudokuApplication application = (SudokuApplication)getApplication();
-    _clockHandler.removeCallbacksAndMessages(null);
-    _clockHandler.sendEmptyMessage(application.clock());
+    if(_clockHandler != null) {
+      _clockHandler.removeCallbacksAndMessages(null);
+      _clockHandler.sendEmptyMessage(application.clock());
+    }
   }
 
   private void stopClock() {
-    _clockHandler.removeCallbacksAndMessages(null);
+    if (_clockHandler != null) {
+      _clockHandler.removeCallbacksAndMessages(null);
+    }
   }
 
   @Override
@@ -1352,7 +1356,7 @@ public class SudokuActivity extends Activity implements SudokuApplication.MenuLi
           if (model != null) {
             app.setSudokuModel(model);
             app.setClock(0);
-            _selectHandler.sendEmptyMessage(-1);
+            if (_selectHandler != null) _selectHandler.sendEmptyMessage(-1);
             startClock();
           }
         }
@@ -1715,6 +1719,7 @@ public class SudokuActivity extends Activity implements SudokuApplication.MenuLi
     else {
       drawable = getEmptyDrawable();
     }
+    if (model.getNumberOfEmptyCells() == 0) stopClock();
     return drawable;
   }
 
