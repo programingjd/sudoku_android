@@ -1,25 +1,26 @@
 apply plugin: 'com.android.application'
 
 android {
-  compileSdkVersion 33
+  namespace 'info.jdavid.games.android.sudoku'
+  compileSdkVersion 36
   defaultConfig {
     applicationId "info.jdavid.games.android.sudoku"
     minSdkVersion 19
-    targetSdkVersion 33
-    versionCode 34
-    versionName "6.0"
+    targetSdk 36
+    versionCode 36
+    versionName "7.0"
   }
   buildTypes {
     release {
       minifyEnabled false
     }
   }
-  lintOptions {
-    abortOnError false
-  }
   compileOptions {
     sourceCompatibility JavaVersion.VERSION_1_8
     targetCompatibility JavaVersion.VERSION_1_8
+  }
+  lint {
+    abortOnError false
   }
 }
 
