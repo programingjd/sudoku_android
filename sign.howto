@@ -1,8 +1,0 @@
-set PATH=%PATH%;c:\Dropbox\sdk\jdk\bin;c:\Dropbox\sdk\android\tools
-cd temp\Production\sudoku_for_android
-[ copy jdavid.ks to that directory ]
-[ edit sudoku_for_android.apk with winrar and delete everything in META-INF ]
-jarsigner -verbose -keystore jdavid.ks sudoku_for_android.apk sudoku_for_android_from_jdavid.info
-jarsigner -verbose -verify sudoku_for_android.apk
-zipalign -v 4 sudoku_for_android.apk sudoku_for_android_v3.x.apk
-
