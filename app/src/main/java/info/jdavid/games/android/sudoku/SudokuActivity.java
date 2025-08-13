@@ -134,7 +134,8 @@ public class SudokuActivity extends Activity implements SudokuApplication.MenuLi
   @Override
   public void onCreate(Bundle bundle) {
     super.onCreate(bundle);
-    setTheme(android.R.style.Theme_Black_NoTitleBar_Fullscreen);
+    setTheme(android.R.style.Theme_Black_NoTitleBar);
+//    setTheme(android.R.style.Theme_Black_NoTitleBar_Fullscreen);
     requestWindowFeature(Window.FEATURE_NO_TITLE);
     _gridBorderWidth = Math.max(1, getResources().getDimensionPixelOffset(R.dimen.twodp));
     _boxBorderWidth = Math.max(1, getResources().getDimensionPixelOffset(R.dimen.twodp));
